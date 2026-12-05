@@ -471,9 +471,9 @@ A：如果忘词了，我能在一秒内现编出来一句。
 
 邮件原文截图：
 
-![图片](media/image1.png)
+![图片](/static/图片1.png)
 
-![图片](media/image2.png)
+![图片](/static/图片2.png)
 
 GitHub 库（包含Issues）：可见第一页中的链接
 
@@ -499,21 +499,21 @@ GitHub：提供材料存储支持
 
 差点忘记附上聊天记录截图切片了，见P21页：
 
-![图片](media/image3.png)
+![图片](/static/图片3.png)
 
-![图片](media/image4.png)
+![图片](/static/图片4.png)
 
-![图片](media/image5.png)
+![图片](/static/图片5.png)
 
 （“所谓”这个词的使用原因见本文第四章节，此处不赘述！）
 
-![图片](media/image6.png)
+![图片](/static/图片6.png)
 
-![图片](media/image7.png)
+![图片](/static/图片7.png)
 
-![图片](media/image8.png)
+![图片](/static/图片8.png)
 
-![图片](media/image9.png)
+![图片](/static/图片9.png)
 
 先这些，具体聊天记录见本章节。
 
